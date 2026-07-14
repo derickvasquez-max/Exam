@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contacto con Estilo</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    /* ---------- Fondo y centrado ---------- */
+    .principal {
+      background-color: #f0f4f8;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* ---------- Tarjeta contenedora ---------- */
+    .tarjeta {
+      background-color: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+      width: 100%;
+      max-width: 450px;
+      padding: 35px;
+    }
+
+    .tarjeta h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .campo {
+      margin-bottom: 18px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+      color: #444;
+      font-size: 14px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      width: 100%;
+      background-color: #f2f2f2;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 14px;
+      outline: none;
+      transition: border 0.2s, box-shadow 0.2s;
+    }
+
+    textarea {
+      height: 120px;
+      resize: none;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    textarea:focus {
+      border-color: #3498db;
+      box-shadow: 0 0 8px rgba(52, 152, 219, 0.5);
+    }
+
+    /* ---------- Botón con efecto 3D ---------- */
+    .btn-enviar {
+      width: 100%;
+      background-color: #2ecc71;
+      color: white;
+      font-weight: bold;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      padding: 14px;
+      cursor: pointer;
+      box-shadow: 0 6px 0 #27ae60; /* base inferior que simula profundidad */
+      transition: background-color 0.2s;
+      margin-top: 5px;
+    }
+
+    .btn-enviar:hover {
+      background-color: #29b765;
+    }
+
+    .btn-enviar:active {
+      transform: translateY(4px);
+      box-shadow: 0 2px 0 #27ae60;
+    }
+  </style>
+</head>
+<body>
+  <div class="principal">
+    <div class="tarjeta">
+      <h2>Contacto</h2>
+      <form method="POST" action="mailto:ejemplo@email.com">
+        <div class="campo">
+          <label for="nombre">Nombre:</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Nombre completo" required>
+        </div>
+        <div class="campo">
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" placeholder="ejemplo@email.com" required>
+        </div>
+        <div class="campo">
+          <label for="mensaje">Mensaje:</label>
+          <textarea id="mensaje" name="mensaje" placeholder="Danos tu mensaje" required></textarea>
+        </div>
+        <button type="submit" class="btn-enviar">Enviar</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.wrapper {
+  width: 1024px;
+  margin: 0 auto;
+  overflow: hidden; /* clearfix para los floats internos */
+}
+
+/* ---------- Columna Izquierda ---------- */
+.columnaIzq {
+  width: 204px;
+  float: left;
+}
+
+.columnaIzq img {
+  width: 100px;
+  display: block;
+  margin: 0 auto;
+}
+
+.columnaIzq .menu {
+  border-top: 1px solid black;
+  margin-top: 30px;
+  text-align: center;
+  list-style: none;
+}
+
+.columnaIzq .menu li a {
+  display: block;
+  text-decoration: none;
+  color: black;
+  padding: 10px;
+}
+
+.columnaIzq .menu li a:hover {
+  color: gray;
+}
+
+/* ---------- Columna Derecha ---------- */
+.columnaDch {
+  width: 779px;
+  float: left;
+  height: 500px;
+  color: slategray;
+  text-align: justify;
+  border-left: 1px solid gray;
+  padding: 20px;
+}
